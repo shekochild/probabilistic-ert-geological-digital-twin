@@ -6,7 +6,7 @@ __pycache__/
 .venv/
 venv/
 env/
-ert_twin/
+
 
 # Jupyter
 .ipynb_checkpoints/
