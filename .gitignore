@@ -20,3 +20,13 @@ Thumbs.db
 
 # Logs
 *.log
+
+# Temporary files
+.tmp.driveupload/
+matplotlib_test.png
+notebooks/matplotlib_test.png
+
+# Temporary and backup notebooks
+Untitled.ipynb
+notebooks/01_geological_model_backup.ipynb
+notebooks/01_geological_model_old.ipynb
